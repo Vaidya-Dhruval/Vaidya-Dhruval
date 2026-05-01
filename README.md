@@ -1,111 +1,95 @@
 <h1 align="center">Hi, I'm Dhruval Vaidya 👋</h1>
 
 <p align="center">
-  <em>🤖 Mechatronics & Robotics Engineer · 🦾 Mobile Robots & Manipulators · 📚 Published Researcher</em>
+  <em>🤖 Robotics Engineer · 🦾 Whole-Body Manipulation · 🟢 Available immediately</em>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=720&lines=Student+Research+Assistant+%40+Fraunhofer+IPA+%F0%9F%87%A9%F0%9F%87%AA;ROS2+%E2%80%A2+C%2FC%2B%2B+%E2%80%A2+Simulink+%E2%80%A2+Embedded+Systems;Commissioning+robots+that+actually+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=00D9A3&center=true&vCenter=true&width=720&lines=Robotics+engineer+%C2%B7+ex-Fraunhofer+IPA;ROS2+%E2%80%A2+PyTorch+%E2%80%A2+MuJoCo+%E2%80%A2+C%2B%2B+%2F+Python;Available+immediately+%C2%B7+Open+to+EU+relocation" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vaidya-Dhruval&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/Vaidya-Dhruval?label=Followers&style=social" alt="followers" />
+  <a href="https://vaidya-dhruval.github.io"><img src="https://img.shields.io/badge/Portfolio-vaidya--dhruval.github.io-00D9A3?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="mailto:dhruvalde.v29@gmail.com"><img src="https://img.shields.io/badge/Email-dhruvalde.v29@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/dhruval-vaidya"><img src="https://img.shields.io/badge/LinkedIn-Dhruval_Vaidya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 About
 
-- 🔬 **Student Research Assistant @ [Fraunhofer IPA](https://www.ipa.fraunhofer.de/)**, Stuttgart — commissioning mobile robots & manipulators and developing project-specific applications
-- 🎓 Pursuing **M.Eng. in Mechatronics & Robotics** at **Hochschule Schmalkalden**, Germany
-- 🚗 Background in **Automotive & CAD Engineering** (B.E. Automobile, 8.7/10) — bridging mechanical design and robotics software
-- 📝 **Published author** — peer-reviewed paper in *Expert Systems with Applications* (Elsevier)
-- 🦾 2+ years across **robotics, embedded systems, CAD/CAE, and product engineering**
-- 💼 **Open to robotics, automation & embedded engineering roles** in Germany / EU
-- 📍 Based in **Stuttgart, Germany** · 🌐 German (B1/B2) · English (Fluent) · Hindi · Gujarati
+```yaml
+role:        robotics_engineer
+location:    Stuttgart, Germany
+status:      available_immediately
+open_to:     [robotics, mobile_manipulation, robot_learning, applied_research]
+focus:       whole-body control · learning-based mobile manipulation
+languages:   [English (fluent), German (intermediate, learning)]
+```
 
----
-
-## 💼 Experience Snapshot
-
-| Role | Organization | Period |
-|------|--------------|--------|
-| 🔬 **Student Research Assistant** | Fraunhofer IPA, Stuttgart 🇩🇪 | 2024 – Present |
-| ⚙️ **Product Application Engineer** | Aspire Designs, India 🇮🇳 | 2021 – 2022 |
-| 📐 **CAD Engineer Intern** | Aspire Designs, India 🇮🇳 | 2020 |
+- 🦾 **Ex-Fraunhofer IPA** — commissioned mobile robots and manipulators across multiple research-industrial projects
+- 🤖 Research focus: **whole-body manipulation & navigation** using **Reinforcement Learning + Behavior Cloning**, validated on contact-rich door opening in **MuJoCo**
+- 📝 Published in **Expert Systems with Applications** (Elsevier, 2021)
+- 💼 **Looking for full-time robotics roles** across the EU — available to start immediately
+- 📍 Based in **Stuttgart, Germany**, open to relocation
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Stack
 
-### 🤖 Robotics & Simulation
+### 🤖 Robot Learning
+<p>
+  <img src="https://img.shields.io/badge/Reinforcement_Learning-00D9A3?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Behavior_Cloning-00D9A3?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/MuJoCo-1F2937?style=for-the-badge&logoColor=white" />
+</p>
+
+### 🦾 Robotics
 <p>
   <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Simulink-FF6F00?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/MoveIt2-0A7BBB?style=for-the-badge&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nav2-1B6AC6?style=for-the-badge&logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&logo=gazebo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Embedded_Systems-3D8DFF?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/URDF-FF4F00?style=for-the-badge&logo=ros&logoColor=white" />
 </p>
 
 ### 💻 Languages
 <p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 </p>
 
-### 🧰 CAD/CAE & Engineering Tools
+### 🧰 Embedded & CAD
 <p>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Creo_Parametric-CC0000?style=for-the-badge&logo=ptc&logoColor=white" />
-  <img src="https://img.shields.io/badge/ANSYS_Workbench-FFB71B?style=for-the-badge&logo=ansys&logoColor=black" />
-  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" />
-  <img src="https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
+  <img src="https://img.shields.io/badge/ANSYS-FFB71B?style=for-the-badge&logo=ansys&logoColor=black" />
+  <img src="https://img.shields.io/badge/Simulink-FF6F00?style=for-the-badge&logo=mathworks&logoColor=white" />
 </p>
 
-### 🐧 Platforms
+### 🐧 Tools & Platforms
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🔬 Featured Research
 
-### 🤖 Mobile Robot Application — ROS2 Path Planning & Control
-> **Built a ROS2-based control and path-planning pipeline for mobile robots, with motion-planning algorithms tuned for optimized trajectories.**
+### 🤖 Whole-Body Manipulation & Navigation using RL + BC
+> **Mobile manipulators that coordinate base and arm as a single coupled system, learned from data and demonstration. Validated on contact-rich door opening in MuJoCo.**
 
-🔧 **Tech:** ROS2 · MATLAB Simulink · C++ · Motion Planning Algorithms
-✨ **Highlights:** Implemented and validated motion planning for autonomous navigation. Used Simulink for system-level design, simulation, and code generation. Foundation work in **ADAS** and **autonomous driving** concepts.
+🔧 **Methods:** Reinforcement Learning · Behavior Cloning · Whole-Body Control
+🧰 **Stack:** PyTorch · MuJoCo · ROS2 · Python
 
-> 📌 *Repository in progress — coming soon*
-
----
-
-### 🖊️ X-Y Pen Plotter — ESP32-Based 2-Axis CNC System
-> **Designed and built a fully working 2-axis pen plotter from scratch using ESP32, stepper drivers, and position sensors — driven by 3D-printed mechanical parts.**
-
-🔧 **Tech:** C/C++ · ESP32 · Embedded Programming · Motor Drivers · 3D Printing
-✨ **Highlights:** End-to-end embedded project — from microcontroller firmware to hardware integration. Generated G-code-style designs and translated them into precise X-Y motion. Demonstrates real-world embedded systems competence.
-
-> 📌 *Repository in progress — coming soon*
-
----
-
-### 📊 Bus Chassis Selection — AHP & TOPSIS Decision Framework
-> **Multi-criteria decision-making framework that selected the optimal bus chassis from 5 Indian-market options using AHP and TOPSIS — published in a peer-reviewed Elsevier journal.**
-
-🔧 **Tech:** AHP · TOPSIS · Multi-Criteria Decision Analysis · Excel
-✨ **Highlights:** Collected primary data from fleet operators, built the AHP-TOPSIS framework, and produced a complete ranking model. Outcome led to a **published research paper** in *Expert Systems with Applications* (2021).
-
-📄 **[Read the Publication →](https://doi.org/) (Expert Systems with Applications, 2021)**
-
----
-
-🔍 **More work in progress** — refining and uploading polished versions of my CV projects. [Browse repositories →](https://github.com/Vaidya-Dhruval?tab=repositories)
+📖 **[Full research deep-dive →](https://vaidya-dhruval.github.io/thesis.html)**
 
 ---
 
@@ -116,47 +100,36 @@
 
 ---
 
-## 🎓 Education
+## 💼 Experience
 
-🇩🇪 **M.Eng., Mechatronics & Robotics** — Hochschule Schmalkalden, Germany *(2022 – Present)*
-&nbsp;&nbsp;&nbsp;&nbsp;Coursework: ROS, C/C++, MATLAB/Simulink, Automation & Control, Python, Embedded Systems, Industry 4.0
-
-🇮🇳 **B.E., Automobile Engineering** — A. D. Patel Institute of Technology *(2017 – 2021)* · **8.7/10**
-&nbsp;&nbsp;&nbsp;&nbsp;Coursework: Machine Design, CAD, Vehicle Dynamics, Manufacturing, Automotive Systems
-
----
-
-## 🏅 Certifications
-
-`ANSYS` &nbsp;·&nbsp; `MATLAB / Simulink` &nbsp;·&nbsp; `AutoCAD` &nbsp;·&nbsp; `Creo Parametric`
+| Period | Role | Organization |
+|--------|------|--------------|
+| **2026 — now** | 🟢 **Available** — looking for next role | Stuttgart, DE |
+| 2024 — 2026 | Research Assistant — Robotics | Fraunhofer IPA · Stuttgart |
+| 2021 — 2022 | Product Application Engineer | Aspire Designs · Anand, India |
+| 2020 | CAD Engineer Intern | Aspire Designs · Anand, India |
 
 ---
 
-
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/dhruval-vaidya">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:dhruvalde.v29@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="tel:+4917685917274">
-    <img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-</p>
+## 📊 GitHub Stats
 
 <p align="center">
-  📍 <strong>Stuttgart, Germany</strong> &nbsp;·&nbsp; 🌍 Open to opportunities across the EU
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Vaidya-Dhruval&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9A3&icon_color=00D9A3&text_color=E6EDF3" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaidya-Dhruval&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9A3&text_color=E6EDF3&langs_count=8" />
 </p>
 
 ---
 
-<p align="center">
-  <em>💡 "The best way to build a robot is to first understand the human problem it's solving."</em>
+## 🌐 Let's Talk
+
+Open to robotics, mobile manipulation, robot learning, and applied research roles across the EU. Available immediately.
+
+<p>
+  <a href="https://vaidya-dhruval.github.io">🌐 vaidya-dhruval.github.io</a> &nbsp;·&nbsp;
+  <a href="mailto:dhruvalde.v29@gmail.com">✉️ dhruvalde.v29@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dhruval-vaidya">💼 LinkedIn</a>
 </p>
 
 <p align="center">
-  ⭐ <strong>Thanks for visiting — feel free to <a href="https://github.com/Vaidya-Dhruval">follow</a> or reach out for collaboration!</strong> ⭐
+  <em>// always happy to talk shop about whole-body control, RL, or a hard engineering problem.</em>
 </p>
