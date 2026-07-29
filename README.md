@@ -1,17 +1,24 @@
 <h1 align="center">Hi, I'm Dhruval Vaidya 👋</h1>
 
 <p align="center">
-  <em>🤖 Robotics Engineer · 🦾 Whole-Body Manipulation · 🟢 Available immediately</em>
+  <a href="https://github.com/dv2922">
+    <img src="https://img.shields.io/badge/🚀_Active_build_log_%26_project_stack-github.com%2Fdv2922-00D9A3?style=for-the-badge&logoColor=0D1117" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=00D9A3&center=true&vCenter=true&width=720&lines=Robotics+engineer+%C2%B7+ex-Fraunhofer+IPA;ROS2+%E2%80%A2+PyTorch+%E2%80%A2+MuJoCo+%E2%80%A2+C%2B%2B+%2F+Python;Available+immediately+%C2%B7+Open+to+EU+relocation" alt="Typing SVG" />
+  <em>🤖 Robotics & AI Systems Engineer · 🏭 Industrial Automation · 🟢 Available immediately</em>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=00D9A3&center=true&vCenter=true&width=720&lines=2+years+at+Fraunhofer+IPA+%C2%B7+Industrial+Automation;ROS2+%E2%80%A2+PyTorch+%E2%80%A2+MuJoCo+%E2%80%A2+C%2B%2B+%2F+Python;Available+immediately+%C2%B7+Open+to+global+relocation" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://vaidya-dhruval.github.io"><img src="https://img.shields.io/badge/Portfolio-vaidya--dhruval.github.io-00D9A3?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="mailto:dhruvalde.v29@gmail.com"><img src="https://img.shields.io/badge/Email-dhruvalde.v29@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/dhruval-vaidya"><img src="https://img.shields.io/badge/LinkedIn-Dhruval_Vaidya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/dv2922"><img src="https://img.shields.io/badge/GitHub-Playground_(dv2922)-30363D?style=for-the-badge&logo=github&logoColor=00D9A3" /></a>
 </p>
 
 ---
@@ -19,18 +26,20 @@
 ## 🧑‍💻 About
 
 ```yaml
-role:        robotics_engineer
+role:        robotics_and_ai_systems_engineer
 location:    Stuttgart, Germany
 status:      available_immediately
+relocation:  open worldwide
+domains:     [industrial_automation, robot_learning, mobile_manipulation]
 open_to:     [robotics, mobile_manipulation, robot_learning, applied_research]
 focus:       whole-body control · learning-based mobile manipulation
 languages:   [English (fluent), German (intermediate, learning)]
 ```
 
-- 🦾 **Ex-Fraunhofer IPA** — commissioned mobile robots and manipulators across multiple research-industrial projects
+- 🏭 **2 years at Fraunhofer IPA** (2024–2026) — industrial automation, commissioning mobile robots and manipulators across multiple research-industrial projects
 - 🤖 Research focus: **whole-body manipulation & navigation** using **Reinforcement Learning + Behavior Cloning**, validated on contact-rich door opening in **MuJoCo**
 - 📝 Published in **Expert Systems with Applications** (Elsevier, 2021)
-- 💼 **Looking for full-time robotics roles** across the EU — available to start immediately
+- 💼 **Looking for full-time robotics roles** worldwide — available to start immediately
 - 📍 Based in **Stuttgart, Germany**, open to relocation
 
 ---
@@ -43,6 +52,7 @@ languages:   [English (fluent), German (intermediate, learning)]
   <img src="https://img.shields.io/badge/Behavior_Cloning-00D9A3?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/MuJoCo-1F2937?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 </p>
 
 ### 🦾 Robotics
@@ -52,6 +62,15 @@ languages:   [English (fluent), German (intermediate, learning)]
   <img src="https://img.shields.io/badge/Nav2-1B6AC6?style=for-the-badge&logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&logo=gazebo&logoColor=white" />
   <img src="https://img.shields.io/badge/URDF-FF4F00?style=for-the-badge&logo=ros&logoColor=white" />
+</p>
+
+### 🏭 Industrial Automation
+<p>
+  <img src="https://img.shields.io/badge/PLC_Programming-005571?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/OPC--UA-005571?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Siemens_TIA_Portal_(basics)-009999?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/B%26R_Automation_(basics)-FF6600?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/SCADA_%26_HMI_(learning)-6E7681?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 💻 Languages
@@ -111,18 +130,9 @@ languages:   [English (fluent), German (intermediate, learning)]
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Vaidya-Dhruval&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9A3&icon_color=00D9A3&text_color=E6EDF3" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaidya-Dhruval&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9A3&text_color=E6EDF3&langs_count=8" />
-</p>
-
----
-
 ## 🌐 Let's Talk
 
-Open to robotics, mobile manipulation, robot learning, and applied research roles across the EU. Available immediately.
+Open to robotics, mobile manipulation, robot learning, and applied research roles worldwide. Available immediately.
 
 <p>
   <a href="https://vaidya-dhruval.github.io">🌐 vaidya-dhruval.github.io</a> &nbsp;·&nbsp;
@@ -130,6 +140,8 @@ Open to robotics, mobile manipulation, robot learning, and applied research role
   <a href="https://www.linkedin.com/in/dhruval-vaidya">💼 LinkedIn</a>
 </p>
 
+> 🧪 **Also:** I keep a separate playground account at **[github.com/dv2922](https://github.com/dv2922)** for hobby experiments, industrial project replicas, and quick prototypes.
+
 <p align="center">
-  <em>// always happy to talk shop about whole-body control, RL, or a hard engineering problem.</em>
+  <em>// always up for a conversation — AI, emerging tech, startups, markets, or ideas worth building.</em>
 </p>
